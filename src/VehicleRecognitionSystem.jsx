@@ -1048,7 +1048,6 @@ const VehicleRecognitionSystem = () => {
                   <Activity className="text-red-500" size={20} />
                   DETECTION LOGS
                 </h2>
-                <p className="text-xs text-slate-500 font-mono mt-1">LIVE DATABASE FEED  READ ONLY</p>
               </div>
 
               <button onClick={() => setPage("home")} className="px-6 py-2 border border-red-500/30 bg-red-500/10 text-red-400 hover:bg-red-500/20 hover:text-white rounded transition-all text-xs font-mono tracking-wider flex items-center gap-2">
