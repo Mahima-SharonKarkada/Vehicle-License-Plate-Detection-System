@@ -730,6 +730,13 @@ const VehicleRecognitionSystem = () => {
         const blob = await captureFrame();
         if (blob) {
           blobToAnalyze = blob;
+
+          // Switch to preview mode with captured image
+          const url = URL.createObjectURL(blob);
+          setImageURL(url);
+          setImageFile(new File([blob], "captured-frame.jpg", { type: "image/jpeg" }));
+          setInputType("file");
+          stopCamera();
         }
       } else if (imageFile) {
         blobToAnalyze = imageFile;
