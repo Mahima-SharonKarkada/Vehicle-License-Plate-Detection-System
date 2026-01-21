@@ -92,10 +92,10 @@ const VehicleRecognitionSystem = () => {
   const ROBOFLOW_API_KEY = import.meta.env.VITE_ROBOFLOW_API_KEY;
 
 
-  const MODEL_VEHICLE = "car_name-mshpx/2";
+  const MODEL_VEHICLE = "car_name-mshpx/3";
   const MODEL_COLOR = "color-u7k6u/2";
   const MODEL_CAR = "car-detect-mceyl/4";
-  const MODEL_PLATE = "numplate-man88/2";
+  const MODEL_PLATE = "numplate-man88/3";
 
   /* ---------------- HELPER: PREPROCESS IMAGE ---------------- */
   const preprocessImage = (canvas) => {
