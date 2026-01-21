@@ -224,7 +224,7 @@ const VehicleRecognitionSystem = () => {
 
       // Helper for API calls
       const fetchModel = async (model) => {
-        const res = await fetch(`/api/roboflow/${model}?api_key=${ROBOFLOW_API_KEY}`, {
+        const res = await fetch(`https://detect.roboflow.com/${model}?api_key=${ROBOFLOW_API_KEY}`, {
           method: "POST",
           headers: { "Content-Type": "application/x-www-form-urlencoded" },
           body: base64Body
