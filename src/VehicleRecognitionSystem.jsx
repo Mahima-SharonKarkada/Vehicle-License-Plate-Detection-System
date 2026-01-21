@@ -680,7 +680,11 @@ const VehicleRecognitionSystem = () => {
 
     const startCamera = async () => {
       try {
-        const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+        const stream = await navigator.mediaDevices.getUserMedia({
+          video: {
+            facingMode: "environment"
+          }
+        });
         setCameraStream(stream);
         setIsCameraActive(true);
         // Wait for video element to be ready then set srcObject
